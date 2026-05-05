@@ -1,0 +1,14 @@
+{
+  "name": "reddit-thread-snapshot",
+  "version": "1.0.0",
+  "description": "Snapshots a public Reddit thread's comments to JSON. Read-only personal tool, manual runs only.",
+  "main": "index.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
